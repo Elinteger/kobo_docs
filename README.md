@@ -1,37 +1,16 @@
-# Starlight Starter Kit: Basics
+# Elis Kobo Modding Docs
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+A simple Starlight documentation to show how I modded my Kobo Clara Colour using KoReader and various Plugins. 
 
-```
-bun create astro@latest -- --template starlight
-```
+Mostly for myself to come back to at some point if I forgot something, but may be useful for someone else out there :)
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Quickstart
 
-## 🚀 Project Structure
+This repository requires for to have the Javascript Runtime [Bun](https://bun.sh/) installed on your system/in your environment.
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+Pull the repo and in a terminal in root run `bun run dev` upon which the website can be accessed *locally* via http://localhost:4321/.
 
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
-
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
-
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
-
-Static assets, like favicons, can be placed in the `public/` directory.
-
-## 🧞 Commands
+## Commands
 
 All commands are run from the root of the project, from a terminal:
 
@@ -44,6 +23,9 @@ All commands are run from the root of the project, from a terminal:
 | `bun astro ...`           | Run CLI commands like `astro add`, `astro check` |
 | `bun astro -- --help`     | Get help using the Astro CLI                     |
 
-## 👀 Want to learn more?
+---
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+
+
+*No AI/LLM has been used in the creation of this repository.*
