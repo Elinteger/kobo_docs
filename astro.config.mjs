@@ -6,20 +6,31 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
+			title: 'Kobo Modding',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
 			sidebar: [
 				{
-					label: 'Guides',
+					label: 'Basics',
 					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
-					],
+						{ label: 'Installing KoReader', slug: 'basics/installing'},
+						{ label: 'Adding new books with Calibre', slug: 'basics/calibre' },
+					]
 				},
 				{
-					label: 'Reference',
-					items: [{ autogenerate: { directory: 'reference' } }],
+					label: 'Customizing KoReader',
+					items: [
+						{ label: 'Changing the UI', slug: 'koreader/ui' },
+						{ label: 'Other Plugins', slug: 'koreader/plugins' },
+					]
 				},
+				{
+					label: 'Customizing your Kobo',
+					items: [
+						{label: 'External Options', slug: 'kobo/external_options'},
+						{ label: 'My external Setup', slug: 'kobo/my_setup' },
+					]
+				}
+
 			],
 		}),
 	],
